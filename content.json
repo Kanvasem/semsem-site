@@ -144,19 +144,23 @@
       "sauces": [
         {
           "name": "Garlic",
-          "color": "#F4EFE2"
+          "color": "#F4EFE2",
+          "image": "/s-garlic.jpg"
         },
         {
           "name": "Tahini",
-          "color": "#D9C39A"
+          "color": "#D9C39A",
+          "image": "/s-tahini.jpg"
         },
         {
           "name": "White",
-          "color": "#FFFFFF"
+          "color": "#FFFFFF",
+          "image": "/s-white.jpg"
         },
         {
           "name": "Fire",
-          "color": "#D2461E"
+          "color": "#D2461E",
+          "image": "/s-fire.jpg"
         }
       ],
       "more_toppings": [
@@ -238,7 +242,7 @@
       {
         "name": "Stuffed Falafel",
         "note": "Onions, sumac, sesame",
-        "image": ""
+        "image": "/m-stuffed-falafel.jpg"
       },
       {
         "name": "Shawarma Plate",
