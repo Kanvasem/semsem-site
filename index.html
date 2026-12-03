@@ -307,9 +307,19 @@ body{background-color:var(--brown);background-image:url("data:image/svg+xml,%3Cs
 .cs-top .brand img{background:var(--cream);border-radius:50%;padding:3px}
 .cs-ig{color:var(--cream)!important;border-color:rgba(251,247,240,.5)!important}
 .cs-ig:hover{background:var(--cream)!important;color:var(--brown)!important}
+.hire{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--saffron);color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:600;padding:11px 16px;text-align:center;position:relative;z-index:31}
+.hire b{font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+.hire-s{display:none}
+.hire-cta{white-space:nowrap;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.hire:hover .hire-cta{text-decoration-thickness:2px}
+.hire-dot{width:9px;height:9px;border-radius:50%;background:var(--brown);box-shadow:0 0 0 0 rgba(93,60,23,.5);animation:hp 1.8s infinite}
+@keyframes hp{70%{box-shadow:0 0 0 8px rgba(93,60,23,0)}100%{box-shadow:0 0 0 0 rgba(93,60,23,0)}}
+@media(prefers-reduced-motion:reduce){.hire-dot{animation:none}}
+@media(max-width:560px){.hire{font-size:.84rem;gap:8px;padding:10px 12px;flex-wrap:nowrap}.hire-x{display:none}.hire-s{display:inline}}
 </style>
 </head>
 <body>
+<a class="hire" href="https://tally.so/r/kbbRjd" target="_blank" rel="noopener"><span class="hire-dot"></span><span><b>We're hiring!</b><span class="hire-x"> Join the <span class="nm">SemSem</span> team on Belmont</span><span class="hire-s"> Join our team</span></span><span class="hire-cta">Apply now →</span></a>
 <header class="cs-top">
   <nav class="nav">
     <a class="brand" href="/" aria-label="SemSem Mediterranean"><img src="/logo.png" alt=""><span class="wm"><b>SemSem</b><small>Mediterranean</small></span></a>
